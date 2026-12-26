@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Clink — Legal &amp; Support</title>
+  <style>
+:root {
+  --bg-top: #070c1a;
+  --bg-bot: #0e1830;
+  --card: rgba(20, 31, 56, 0.72);
+  --border: rgba(226, 236, 255, 0.12);
+  --text: #eef3fb;
+  --muted: #a6b7d4;
+  --gold: #e6c67e;
+  --celadon: #8fd8cf;
+}
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  background: radial-gradient(circle at 82% 8%, rgba(230, 198, 126, 0.12), transparent 40%),
+              linear-gradient(180deg, var(--bg-top) 0%, var(--bg-bot) 100%);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Hiragino Sans", "Apple SD Gothic Neo", "PingFang SC", "Noto Sans", sans-serif;
+  line-height: 1.72;
+  -webkit-font-smoothing: antialiased;
+}
+.wrap {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 40px 20px 64px;
+}
+header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  margin-bottom: 28px;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: var(--text);
+}
+.star {
+  color: var(--gold);
+  font-size: 18px;
+}
+.brand-name {
+  font-family: ui-serif, Georgia, "Songti SC", "Hiragino Mincho ProN", serif;
+  font-size: 20px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+}
+.lang-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.lang-btn {
+  appearance: none;
+  border: 1px solid var(--border);
+  background: rgba(255, 255, 255, 0.04);
+  color: var(--muted);
+  font-size: 12px;
+  padding: 5px 10px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: all 0.16s ease;
+}
+.lang-btn:hover {
+  border-color: rgba(230, 198, 126, 0.45);
+  color: var(--text);
+}
+.lang-btn.active {
+  background: rgba(230, 198, 126, 0.16);
+  border-color: rgba(230, 198, 126, 0.55);
+  color: var(--gold);
+  font-weight: 600;
+}
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  padding: 28px 24px;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+h1 {
+  margin: 0 0 6px;
+  font-family: ui-serif, Georgia, "Songti SC", "Hiragino Mincho ProN", serif;
+  font-size: 26px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+.meta {
+  font-size: 13px;
+  color: var(--muted);
+  margin: 0 0 24px;
+}
+section {
+  padding-top: 18px;
+  margin-top: 18px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+section:first-of-type {
+  padding-top: 0;
+  margin-top: 0;
+  border-top: none;
+}
+h2 {
+  margin: 0 0 8px;
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--gold);
+}
+p {
+  margin: 0 0 10px;
+  font-size: 14.5px;
+  color: rgba(238, 243, 251, 0.92);
+}
+p:last-child { margin-bottom: 0; }
+a {
+  color: var(--celadon);
+  text-decoration: none;
+}
+a:hover { text-decoration: underline; }
+footer {
+  margin-top: 28px;
+  text-align: center;
+  font-size: 12.5px;
+  color: var(--muted);
+}
+footer .sep {
+  margin: 0 8px;
+  opacity: 0.45;
+}
+.lang-panel { display: none; }
+.lang-panel.active { display: block; }
+noscript .lang-panel[data-lang="en"],
+noscript .lang-panel[data-lang="zh-Hans"] { display: block; margin-bottom: 24px; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <main class="card">
+      <h1>✦ Clink</h1>
+      <p class="meta">Official Privacy Policy &amp; Support Pages</p>
+      <section>
+        <p><a href="./clink/privacy.html">Clink Privacy Policy / 隐私政策 / プライバシーポリシー / 개인정보 처리방침</a></p>
+        <p><a href="./clink/support.html">Clink Support &amp; FAQ / 技术支持 / サポート / 지원</a></p>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

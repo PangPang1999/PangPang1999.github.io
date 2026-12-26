@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Clink — Support</title>
+  <style>
+:root {
+  --bg-top: #070c1a;
+  --bg-bot: #0e1830;
+  --card: rgba(20, 31, 56, 0.72);
+  --border: rgba(226, 236, 255, 0.12);
+  --text: #eef3fb;
+  --muted: #a6b7d4;
+  --gold: #e6c67e;
+  --celadon: #8fd8cf;
+}
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  background: radial-gradient(circle at 82% 8%, rgba(230, 198, 126, 0.12), transparent 40%),
+              linear-gradient(180deg, var(--bg-top) 0%, var(--bg-bot) 100%);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Hiragino Sans", "Apple SD Gothic Neo", "PingFang SC", "Noto Sans", sans-serif;
+  line-height: 1.72;
+  -webkit-font-smoothing: antialiased;
+}
+.wrap {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 40px 20px 64px;
+}
+header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  margin-bottom: 28px;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: var(--text);
+}
+.star {
+  color: var(--gold);
+  font-size: 18px;
+}
+.brand-name {
+  font-family: ui-serif, Georgia, "Songti SC", "Hiragino Mincho ProN", serif;
+  font-size: 20px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+}
+.lang-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.lang-btn {
+  appearance: none;
+  border: 1px solid var(--border);
+  background: rgba(255, 255, 255, 0.04);
+  color: var(--muted);
+  font-size: 12px;
+  padding: 5px 10px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: all 0.16s ease;
+}
+.lang-btn:hover {
+  border-color: rgba(230, 198, 126, 0.45);
+  color: var(--text);
+}
+.lang-btn.active {
+  background: rgba(230, 198, 126, 0.16);
+  border-color: rgba(230, 198, 126, 0.55);
+  color: var(--gold);
+  font-weight: 600;
+}
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  padding: 28px 24px;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+h1 {
+  margin: 0 0 6px;
+  font-family: ui-serif, Georgia, "Songti SC", "Hiragino Mincho ProN", serif;
+  font-size: 26px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+.meta {
+  font-size: 13px;
+  color: var(--muted);
+  margin: 0 0 24px;
+}
+section {
+  padding-top: 18px;
+  margin-top: 18px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+section:first-of-type {
+  padding-top: 0;
+  margin-top: 0;
+  border-top: none;
+}
+h2 {
+  margin: 0 0 8px;
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--gold);
+}
+p {
+  margin: 0 0 10px;
+  font-size: 14.5px;
+  color: rgba(238, 243, 251, 0.92);
+}
+p:last-child { margin-bottom: 0; }
+a {
+  color: var(--celadon);
+  text-decoration: none;
+}
+a:hover { text-decoration: underline; }
+footer {
+  margin-top: 28px;
+  text-align: center;
+  font-size: 12.5px;
+  color: var(--muted);
+}
+footer .sep {
+  margin: 0 8px;
+  opacity: 0.45;
+}
+.lang-panel { display: none; }
+.lang-panel.active { display: block; }
+noscript .lang-panel[data-lang="en"],
+noscript .lang-panel[data-lang="zh-Hans"] { display: block; margin-bottom: 24px; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="./support.html">
+        <span class="star">✦</span>
+        <span class="brand-name">Clink</span>
+      </a>
+      <nav class="lang-bar" aria-label="Language">
+        <button class="lang-btn" data-lang="zh-Hans">简体中文</button>
+        <button class="lang-btn" data-lang="zh-Hant">繁體中文</button>
+        <button class="lang-btn" data-lang="en">English</button>
+        <button class="lang-btn" data-lang="ja">日本語</button>
+        <button class="lang-btn" data-lang="ko">한국어</button>
+      </nav>
+    </header>
+
+    <main class="card">
+      <article class="lang-panel active" data-lang="en">
+        <h1>Support &amp; FAQ</h1>
+        <p class="meta">Clink · Never drift apart from the people who matter</p>
+        <section>
+          <h2>How does Hold-to-Clink work?</h2>
+          <p>After a call, text, or coffee, press and hold a person's star until the glass clinks. Stars resting on the Sea of Forgetting rise back into the night sky, and you can optionally save a one-line note to their Star Trail.</p>
+        </section>
+        <section>
+          <h2>How do I add the Home Screen Widget?</h2>
+          <p>Long-press an empty area on your iPhone Home Screen, tap “+”, search for Clink, and choose Medium or Large. Long-press the widget and tap Edit to show everyone, filter by relationship, or hand-pick people.</p>
+        </section>
+        <section>
+          <h2>Purchases, Restore &amp; Subscriptions</h2>
+          <p>To restore an existing Clink Pro purchase on a new device, double-tap the lunar wind chime to open Clink Pro and tap “Restore” at the bottom. Subscriptions can be managed or canceled anytime in iOS Settings → Apple Account → Subscriptions.</p>
+        </section>
+        <section>
+          <h2>Contact Support</h2>
+          <p>Questions, feedback, or bug reports? Email <a href="mailto:ppp_melody@163.com">ppp_melody@163.com</a> and we'll get back to you.</p>
+        </section>
+      </article>
+
+      <article class="lang-panel" data-lang="zh-Hans">
+        <h1>技术支持与常见问题</h1>
+        <p class="meta">常念 Clink · 常念之人，不错过</p>
+        <section>
+          <h2>如何记录联系（长按碰杯）？</h2>
+          <p>每次联系或见面后，在星海或详情页长按对应星体蓄满碰杯即可记下今天已联系；沉在远海的星会升回夜空，还可顺手为 TA 的星轨记下一句近况。</p>
+        </section>
+        <section>
+          <h2>如何添加桌面小组件？</h2>
+          <p>在主屏幕长按空白处进入编辑模式，点左上角「+」搜索 Clink 添加中号或大号小组件。长按小组件选「编辑」，可切换全部、按关系标签或自选联系人展示。</p>
+        </section>
+        <section>
+          <h2>恢复购买与订阅管理</h2>
+          <p>更换设备后，可双击月面风铃打开 Clink Pro 短册，点击底部「恢复购买」即可同步权益。年度订阅可随时在 iPhone「设置 → Apple 账户 → 订阅」中管理或取消。</p>
+        </section>
+        <section>
+          <h2>联系支持</h2>
+          <p>如遇任何问题或有功能建议，欢迎致信 <a href="mailto:ppp_melody@163.com">ppp_melody@163.com</a>。</p>
+        </section>
+      </article>
+
+      <article class="lang-panel" data-lang="zh-Hant">
+        <h1>技術支援與常見問題</h1>
+        <p class="meta">常念 Clink · 常念之人，不錯過</p>
+        <section>
+          <h2>如何記錄聯絡（長按碰杯）？</h2>
+          <p>每次聯絡或見面後，在星海或詳情頁長按對應星體蓄滿碰杯即可記下今天已聯絡；沉在遠海的星會升回夜空，還可順手在星軌記下一句近況。</p>
+        </section>
+        <section>
+          <h2>如何新增桌面小工具？</h2>
+          <p>在主畫面長按空白處進入編輯模式，點左上角「+」搜尋 Clink 加入中號或大號小工具。長按小工具選「編輯」，可切換全部、依關係標籤或自選聯絡人顯示。</p>
+        </section>
+        <section>
+          <h2>恢復購買與訂閱管理</h2>
+          <p>更換裝置後，可雙擊月面風鈴開啟 Clink Pro 短冊，點擊底部「恢復購買」同步權益。年度訂閱可隨時於 iPhone「設定 → Apple 帳號 → 訂閱項目」中管理或取消。</p>
+        </section>
+        <section>
+          <h2>聯絡支援</h2>
+          <p>如有任何疑問或建議，歡迎寄信至 <a href="mailto:ppp_melody@163.com">ppp_melody@163.com</a>。</p>
+        </section>
+      </article>
+
+      <article class="lang-panel" data-lang="ja">
+        <h1>サポート＆よくある質問</h1>
+        <p class="meta">Clink · 想う人を、忘れない</p>
+        <section>
+          <h2>長押し乾杯（連絡の記録）について</h2>
+          <p>メッセージや通話のあと、星を長押しして乾杯すると今日の連絡が記録されます。遠海に沈んでいた星も夜空へ戻り、ひとことメモを星軌に残せます。</p>
+        </section>
+        <section>
+          <h2>ホーム画面ウィジェットの追加方法</h2>
+          <p>ホーム画面の空きスペースを長押しし、左上の「＋」から Clink を検索して追加してください。ウィジェットを長押し編集すると、全員・関係タグ別・個別選択を切り替えられます。</p>
+        </section>
+        <section>
+          <h2>購入の復元とサブスクリプション管理</h2>
+          <p>機種変更時などは月面の風鈴をダブルタップして短冊を開き、下部の「購入を復元」をタップしてください。年額プランの管理・解約は iPhone の「設定 → Apple Account → サブスクリプション」からいつでも行えます。</p>
+        </section>
+        <section>
+          <h2>お問い合わせ</h2>
+          <p>ご不明点やご要望は <a href="mailto:ppp_melody@163.com">ppp_melody@163.com</a> までメールでお問い合わせください。</p>
+        </section>
+      </article>
+
+      <article class="lang-panel" data-lang="ko">
+        <h1>지원 및 자주 묻는 질문</h1>
+        <p class="meta">Clink · 그리운 인연, 놓치지 않게</p>
+        <section>
+          <h2>길게 눌러 연락 기록하기</h2>
+          <p>안부 문자나 통화를 마친 뒤 해당 별을 길게 눌러 잔을 부딪히면 오늘의 연락이 기록됩니다. 먼 바다에 머물던 별도 밤하늘로 떠오르며, 별의 궤적에 한 줄 메모를 남길 수 있어요.</p>
+        </section>
+        <section>
+          <h2>홈 화면 위젯 추가 방법</h2>
+          <p>홈 화면의 빈 공간을 길게 누른 뒤 왼쪽 상단 ‘+’에서 Clink를 검색해 추가하세요. 위젯을 길게 눌러 편집하면 전체, 관계 태그별 또는 직접 선택한 인연만 모아볼 수 있습니다.</p>
+        </section>
+        <section>
+          <h2>구매 복원 및 구독 관리</h2>
+          <p>새 기기에서는 달의 풍경을 두 번 탭해 Clink Pro를 연 뒤 하단 ‘구매 복원’을 눌러 주세요. 연간 구독은 iPhone ‘설정 → Apple 계정 → 구독’에서 언제든 관리하거나 해지할 수 있습니다.</p>
+        </section>
+        <section>
+          <h2>문의하기</h2>
+          <p>궁금한 점이나 의견이 있으시면 <a href="mailto:ppp_melody@163.com">ppp_melody@163.com</a>로 메일을 보내 주세요.</p>
+        </section>
+      </article>
+    </main>
+
+    <footer>
+      <a href="./privacy.html">Privacy Policy</a>
+      <span class="sep">·</span>
+      <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Apple Standard EULA</a>
+    </footer>
+  </div>
+  <script>
+    window.PAGE_TITLES = {
+      "zh-Hans": "Clink 常念 — 技术支持",
+      "zh-Hant": "Clink 常念 — 技術支援",
+      "en": "Clink — Support",
+      "ja": "Clink — サポート",
+      "ko": "Clink — 지원"
+    };
+  </script>
+  
+<script>
+(function() {
+  var SUPPORTED = ["zh-Hans", "zh-Hant", "en", "ja", "ko"];
+  function resolveLang(raw) {
+    if (!raw) return null;
+    var s = raw.toLowerCase();
+    if (s === "zh-hant" || s.indexOf("zh-tw") === 0 || s.indexOf("zh-hk") === 0 || s.indexOf("zh-mo") === 0) return "zh-Hant";
+    if (s.indexOf("zh") === 0) return "zh-Hans";
+    if (s.indexOf("ja") === 0) return "ja";
+    if (s.indexOf("ko") === 0) return "ko";
+    if (s.indexOf("en") === 0) return "en";
+    return null;
+  }
+  function setLang(lang, updateUrl) {
+    if (SUPPORTED.indexOf(lang) === -1) lang = "en";
+    document.documentElement.lang = lang;
+    var panels = document.querySelectorAll(".lang-panel");
+    for (var i = 0; i < panels.length; i++) {
+      panels[i].classList.toggle("active", panels[i].getAttribute("data-lang") === lang);
+    }
+    var btns = document.querySelectorAll(".lang-btn");
+    for (var j = 0; j < btns.length; j++) {
+      btns[j].classList.toggle("active", btns[j].getAttribute("data-lang") === lang);
+    }
+    var titles = window.PAGE_TITLES || {};
+    if (titles[lang]) document.title = titles[lang];
+    if (updateUrl && window.history && window.history.replaceState) {
+      var u = new URL(window.location.href);
+      u.searchParams.set("lang", lang);
+      window.history.replaceState(null, "", u.toString());
+    }
+  }
+  var params = new URLSearchParams(window.location.search);
+  var initial = resolveLang(params.get("lang")) || resolveLang(navigator.language) || "en";
+  setLang(initial, false);
+  var btns = document.querySelectorAll(".lang-btn");
+  for (var k = 0; k < btns.length; k++) {
+    btns[k].addEventListener("click", function() {
+      setLang(this.getAttribute("data-lang"), true);
+    });
+  }
+})();
+</script>
+
+</body>
+</html>
